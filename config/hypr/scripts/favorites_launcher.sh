@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Copyright (C) 2026 Sebastian-Code-0
+# Copyright (C) 2026 svbyte
 # SPDX-License-Identifier: GPL-3.0-or-later
 # Menu de aplicaciones favoritas/mas usadas (wlogout con un boton por app)
 

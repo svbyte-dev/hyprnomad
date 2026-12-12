@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Copyright (C) 2026 Sebastian-Code-0
+# Copyright (C) 2026 svbyte
 # SPDX-License-Identifier: GPL-3.0-or-later
 # Instala estos dotfiles: copia config/ a ~/.config (con respaldo de lo que ya exista),
 # deja los wallpapers de ejemplo y genera la paleta inicial de pywal.

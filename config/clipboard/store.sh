@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Copyright (C) 2026 Sebastian-Code-0
+# Copyright (C) 2026 svbyte
 # SPDX-License-Identifier: GPL-3.0-or-later
 # Guarda el portapapeles en cliphist, anota la hora y aplica el limite
 CONF=~/.config/clipboard/clipboard.conf

@@ -1,4 +1,4 @@
-# Copyright (C) 2026 Sebastian-Code-0
+# Copyright (C) 2026 svbyte
 # SPDX-License-Identifier: GPL-3.0-or-later
 # Rutas del wallpaper: carpeta de imagenes del usuario (XDG) + Wallpapers.
 # Se pueden sobrescribir con las variables WALLPAPER_DIR y WALLPAPER_LINK.

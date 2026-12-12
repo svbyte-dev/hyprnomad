@@ -1,5 +1,5 @@
 #!/bin/bash
-# Copyright (C) 2026 Sebastian-Code-0
+# Copyright (C) 2026 svbyte
 # SPDX-License-Identifier: GPL-3.0-or-later
 
 . "$HOME/.config/hypr/scripts/wallpaper-paths.sh"

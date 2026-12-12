@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Copyright (C) 2026 Sebastian-Code-0
+# Copyright (C) 2026 svbyte
 # SPDX-License-Identifier: GPL-3.0-or-later
 # Genera los iconos de wlogout (glifos Nerd Font blancos, 512x512) en icons/.
 # Requiere ImageMagick y SpaceMono Nerd Font.
