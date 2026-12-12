@@ -120,7 +120,7 @@ packages.
 ## Install
 
 ```sh
-git clone https://github.com/Sebastian-Code-0/hyprnomad.git
+git clone https://github.com/svbyte-dev/hyprnomad.git
 cd hyprnomad
 ./install.sh --simular   # dry run: shows what it would do
 ./install.sh
@@ -215,6 +215,7 @@ Extra keys per app:
 | `br` / `bv` | Restore / empty trash |
 | `aa` | Open |
 | `Ctrl+A` | Select all |
+| `bn` / `bf` | Rename from scratch / edit the end of the name |
 | `cm` | Make executable |
 | `cb` | Backup |
 | `na` / `nd` / `ns` | New file / folder / folder from selection |
@@ -235,7 +236,7 @@ This is my personal setup, shared as-is and tested on a single laptop (Arch Linu
 - [hyprstellar](https://github.com/xeji01/hyprstellar) — one of the projects that
   inspired this setup, especially its general layout and overall feel.
 
-Licensed under GPL-3.0-or-later.
+Made by [svbyte](https://svbyte.dev). Licensed under GPL-3.0-or-later.
 
 ---
 

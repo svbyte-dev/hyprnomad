@@ -118,7 +118,7 @@ pacman.
 ## Instalar
 
 ```sh
-git clone https://github.com/Sebastian-Code-0/hyprnomad.git
+git clone https://github.com/svbyte-dev/hyprnomad.git
 cd hyprnomad
 ./install.sh --simular   # simulacro: muestra lo que haría
 ./install.sh
@@ -213,6 +213,7 @@ Teclas extra por app:
 | `br` / `bv` | Restaurar / vaciar papelera |
 | `aa` | Abrir |
 | `Ctrl+A` | Seleccionar todo |
+| `bn` / `bf` | Renombrar desde cero / editar el final del nombre |
 | `cm` | Hacer ejecutable |
 | `cb` | Crear respaldo |
 | `na` / `nd` / `ns` | Crear archivo / carpeta / carpeta con selección |
@@ -233,7 +234,7 @@ Este es mi setup personal, compartido tal cual y probado en un solo portátil (A
 - [hyprstellar](https://github.com/xeji01/hyprstellar) — uno de los proyectos que
   inspiraron este setup, sobre todo su organización general y su estilo.
 
-Publicado bajo licencia GPL-3.0-or-later.
+Hecho por [svbyte](https://svbyte.dev). Publicado bajo licencia GPL-3.0-or-later.
 
 ---
 
