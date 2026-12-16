@@ -368,15 +368,6 @@ hl.window_rule({
 })
 
 hl.window_rule({
-    name  = "nmtui-float",
-    match = { title = "^(nmtui)$" },
-
-    float  = true,
-    size   = "850 400",
-    center = true,
-})
-
-hl.window_rule({
     name  = "qalc-float",
     match = { title = "^(qalc-float)$" },
 
